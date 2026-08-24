@@ -1,0 +1,273 @@
+.details-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+.details-header {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.details-header h1 {
+  font-size: 24px;
+  color: #111827;
+}
+
+.back-button {
+  padding: 9px 15px;
+  border: 1px solid #d1d5db;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #374151;
+}
+
+.back-button:hover {
+  background: #f3f4f6;
+}
+
+.details-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.habit-info-card,
+.backfill-card,
+.history-card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.habit-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.habit-title h2 {
+  font-size: 26px;
+  color: #111827;
+}
+
+.habit-title p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+.habit-check-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.stat {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.stat span {
+  font-size: 24px;
+}
+
+.stat strong {
+  margin-top: 5px;
+  font-size: 24px;
+  color: #111827;
+}
+
+.stat small {
+  margin-top: 4px;
+  color: #6b7280;
+}
+
+.backfill-card h2,
+.history-card h2 {
+  color: #111827;
+  font-size: 20px;
+}
+
+.backfill-card > p {
+  margin-top: 6px;
+  margin-bottom: 20px;
+  color: #6b7280;
+}
+
+.backfill-card form {
+  display: flex;
+  gap: 12px;
+}
+
+.backfill-card input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.backfill-card button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.backfill-card button:hover {
+  background: #1d4ed8;
+}
+
+.backfill-card button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+.error-message {
+  margin-top: 15px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.success-message {
+  margin-top: 15px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  background: #f0fdf4;
+  color: #16a34a;
+  font-size: 14px;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.history-header p {
+  margin-top: 5px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.history-header > span {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.history-date {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.history-date span {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.history-date strong {
+  color: #374151;
+}
+
+.history-item small {
+  color: #9ca3af;
+}
+
+.no-history {
+  padding: 30px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.details-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+}
+
+@media (max-width: 600px) {
+  .details-header {
+    padding: 18px 20px;
+  }
+
+  .details-header h1 {
+    font-size: 20px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .backfill-card form {
+    flex-direction: column;
+  }
+
+  .history-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
